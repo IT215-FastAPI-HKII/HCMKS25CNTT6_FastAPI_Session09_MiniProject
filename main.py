@@ -1,9 +1,10 @@
+from fastapi import FastAPI, HTTPException, Request
+from pydantic import BaseModel, Field
 from datetime import datetime
 from enum import Enum
 from typing import Optional
-from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import JSONResponse
-from pydantic import BaseModel, Field
+
 
 app = FastAPI()
 
